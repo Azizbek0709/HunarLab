@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUNARLAB — Создавай. Изучай. Достигай.</title>
+    <link rel="stylesheet" href="home_page.css">
+</head>
+
+<body>
+
+    <!-- ШАПКА САЙТА -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">H</span>
+                HUNAR<span>LAB</span>
+            </a>
+
+            <div class="nav-buttons">
+                <a href="#home" class="home-button">⌂</a>
+                <a href="#enroll" class="btn">Записаться ➤</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="subtitle">ЛАБОРАТОРИЯ БУДУЩЕГО</p>
+
+                <h1>
+                    HUNAR<span>LAB</span>
+                </h1>
+
+                <h2>
+                    Создавай. Изучай.
+                    <span>Достигай.</span>
+                </h2>
+
+                <p class="hero-description">
+                    Современная лаборатория для изучения технологий,
+                    робототехники, программирования и инноваций.
+                </p>
+
+                <a href="#directions" class="btn">
+                    Начать обучение →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- НАШИ НАПРАВЛЕНИЯ -->
+        <section class="directions" id="directions">
+
+            <div class="section-heading">
+                <h2>Наши направления</h2>
+                <a href="#enroll">Узнать больше →</a>
+            </div>
+
+            <div class="direction-container">
+
+                <a href="3d-modeling.html" class="direction-card card-3d">
+                    <div class="card-icon">⬡</div>
+                    <h3>3D-моделирование</h3>
+                    <p>Проектируй и создавай свои 3D-миры</p>
+                    <span class="arrow">›</span>
+                </a>
+
+                <a href="electronics.html" class="direction-card card-electronics">
+                    <div class="card-icon">▦</div>
+                    <h3>Схемотехника</h3>
+                    <p>Изучай электронику и создавай схемы</p>
+                    <span class="arrow">›</span>
+                </a>
+
+                <a href="programming.html" class="direction-card card-programming">
+                    <div class="card-icon">&lt;/&gt;</div>
+                    <h3>Программирование</h3>
+                    <p>Пиши код и воплощай идеи в жизнь</p>
+                    <span class="arrow">›</span>
+                </a>
+
+                <a href="design.html" class="direction-card card-design">
+                    <div class="card-icon">♧</div>
+                    <h3>Дизайн</h3>
+                    <p>Развивай креативность и создавай стиль</p>
+                    <span class="arrow">›</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- О НАС -->
+        <section class="about" id="about">
+
+            <div class="about-content">
+
+                <h2>О ХунарЛаб</h2>
+
+                <p>
+                    ХунарЛаб — это пространство, где технологии
+                    встречаются с творчеством. Мы обучаем,
+                    вдохновляем и помогаем раскрыть свой потенциал.
+                </p>
+
+                <a href="#enroll" class="btn-outline">
+                    Узнать больше →
+                </a>
+
+            </div>
+
+
+            <!-- ПРЕИМУЩЕСТВА -->
+            <div class="features">
+
+                <div class="feature">
+                    <div class="feature-icon">♧</div>
+                    <h4>Инновационное обучение</h4>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">♙</div>
+                    <h4>Опытные наставники</h4>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⚙</div>
+                    <h4>Современное оборудование</h4>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ЗАПИСЬ НА ОБУЧЕНИЕ -->
+        <section class="enroll" id="enroll">
+
+            <h2>
+                Делай шаг к своему будущему
+                вместе с <span>ХунарЛаб!</span>
+            </h2>
+
+            <a href="https://wa.me/" class="btn">
+                Записаться сейчас →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            HUNAR<span>LAB</span>
+        </a>
+
+        <p>
+            © <span id="year"></span> HUNARLAB.
+            Все права защищены.
+        </p>
+
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
